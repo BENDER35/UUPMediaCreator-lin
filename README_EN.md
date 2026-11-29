@@ -1,0 +1,61 @@
+# Ubuntu / Debian
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+🌐 Languages / Idiomas: English (this file) · Español 📖 Technical guide / Guía técnica: English · Español
+
+## Main files
+
+- `package_release.sh`
+- `publish.cmd`
+- `publish_linux.sh`
+- `publish_linux_x64.cmd`
+- `publish_win_arm64.cmd`
+- `publish_win_legacy.cmd`
+- `publish_win_x64.cmd`
+- `publish_win_x86.cmd`
+- `src/DeleteAllBinObj.cmd`
+- `thirdparty/DeleteAllBinObj.cmd`
+- `winmds/rebuild.cmd`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/UUPMediaCreator-lin.git
+cd UUPMediaCreator-lin
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+sudo apt-get install genisoimage
+sudo apt-get install dotnet-runtime-10.0   # or the .NET 10 SDK
+sudo pacman -S genisoimage dotnet-runtime
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/UUPMediaCreator-lin`
+- GitLab: `BENDER_5000/UUPMediaCreator-lin`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
