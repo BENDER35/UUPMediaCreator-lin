@@ -75,3 +75,11 @@ Para m谩s contexto: 馃寪 Languages / Idiomas: English (this file) 路 Espa帽ol 馃
 2. Clona el repositorio y entra en 茅l: `git clone <url> && cd <repo>`.
 3. Para sincronizar espejos desde el m贸vil, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta `scripts/mirror-to-gitlab.termux.sh` o `scripts/mirror-to-github.termux.sh`.
 4. Verifica con `git status`, `git ls-remote` y comprobando que los cambios aparecen en la otra plataforma.
+
+
+## Ap茅ndice: versi贸n Windows (.NET)
+
+1. Instala el SDK de .NET 10 y abre PowerShell en `dotnet/MirrorNet`.
+2. Compila con `dotnet publish -c Release -r win-x64 --self-contained false`.
+3. Define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta `MirrorNet.exe --to=gitlab` o `--to=github`.
+4. El programa comprueba cada c贸digo de salida de `git` y avisa si falla algo.
